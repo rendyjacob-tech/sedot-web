@@ -1,5 +1,5 @@
-# Sedot — situs produk
+# Jala — situs produk
 
-Halaman produk untuk **Sedot**, download manager serba bisa untuk macOS.
+Halaman produk untuk **Jala**, download manager serba bisa untuk macOS.
 Dipublikasikan lewat GitHub Pages. Halaman legal dihasilkan dari dokumen aplikasi
 dengan `scripts/build-website.py` di repositori aplikasi.
